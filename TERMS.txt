@@ -1,0 +1,8 @@
+XblSHNIK Home and Drive International 0.40.0
+Copyright 2026 XblSHNIK. All rights reserved.
+
+You may download, install and use the unmodified applications free of charge worldwide. You may make backup copies for your own use. No permission is granted to redistribute, sell, sublicense or modify the proprietary applications, except as permitted by applicable law. These terms do not limit rights granted by third-party licenses or mandatory local law. The applications are provided as is, without warranties to the extent permitted by law.
+
+The applications check GitHub Releases for signed updates at startup and hourly. GitHub receives ordinary HTTPS request metadata. The update service does not receive your shared files, passwords or connection codes. Store your own backups. Only share a dedicated folder on a trusted private network.
+
+Home includes the CPython 3.14.11 Windows embeddable distribution from the Python Software Foundation, with the parent application directory added to the module search path. See runtime/LICENSE.txt and OpenSSL-LICENSE.txt. The Windows runtime components remain subject to their own terms. Drive uses the installed Microsoft .NET Framework. No third-party project endorses this distribution.
